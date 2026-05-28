@@ -7,7 +7,7 @@ export function FestiveBanner() {
       <div className="relative mx-auto max-w-[1400px] overflow-hidden rounded-[2px]" style={{ boxShadow: "var(--shadow-luxury)" }}>
         <div className="relative aspect-[16/9] w-full lg:aspect-[16/7]">
           <img src={festive} alt="Festive Diwali jewellery with diyas and marigolds" loading="lazy" width={1600} height={800}
-               className="h-full w-full object-cover" />
+               className="absolute inset-0 h-full w-full object-cover" />
           <div className="absolute inset-0" style={{ background: "linear-gradient(90deg, oklch(0.32 0.13 18 / 0.82), oklch(0.32 0.13 18 / 0.25) 70%, transparent)" }} />
         </div>
         <div className="absolute inset-0 flex items-center p-8 lg:p-16">

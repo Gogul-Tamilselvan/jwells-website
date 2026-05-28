@@ -16,14 +16,14 @@ export function NewArrivals() {
   return (
     <section className="bg-cream px-6 py-24 lg:px-12 lg:py-32">
       <div className="mx-auto max-w-[1400px]">
-        <div className="flex flex-col items-end justify-between gap-8 lg:flex-row">
+        <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
           <SectionHeading
             align="left"
             eyebrow="Just Landed"
             title={<>New <em className="italic text-gold-shimmer">Arrivals</em></>}
             description="Pieces fresh from the atelier — for the season of celebrations ahead."
           />
-          <a href="#" className="text-[11px] uppercase tracking-[0.3em] text-foreground hover:text-[var(--gold-deep)]">
+          <a href="#" className="self-start text-[11px] uppercase tracking-[0.3em] text-foreground hover:text-[var(--gold-deep)] lg:self-auto lg:pb-1">
             View all →
           </a>
         </div>

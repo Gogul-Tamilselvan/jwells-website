@@ -33,7 +33,7 @@ export function BrandStory() {
           <div className="relative aspect-[16/10] overflow-hidden rounded-[2px]"
                style={{ boxShadow: "var(--shadow-luxury)" }}>
             <img src={story} alt="Master jeweller crafting a gold pendant" loading="lazy" width={1600} height={1000}
-                 className="h-full w-full object-cover" />
+                 className="absolute inset-0 h-full w-full object-cover" />
             <div className="absolute inset-0 bg-gradient-to-t from-foreground/60 to-transparent" />
             <div className="pointer-events-none absolute inset-3 border border-[var(--gold)]/40" />
           </div>

@@ -57,8 +57,8 @@ export function Hero() {
               ["22K", "Pure Gold"],
               ["BIS", "Hallmarked"],
               ["1000+", "Artisans"],
-            ].map(([k, v]) => (
-              <div key={k}>
+            ].map(([k, v], i) => (
+              <div key={k} className={`${i > 0 ? "border-l border-[var(--gold)]/30" : ""}`}>
                 <div className="font-display text-2xl text-foreground">{k}</div>
                 <div className="mt-1 text-[10px] uppercase tracking-[0.2em] text-muted-foreground">{v}</div>
               </div>
@@ -70,7 +70,7 @@ export function Hero() {
           <div className="relative mx-auto aspect-[4/5] max-w-[560px] overflow-hidden rounded-[2px]"
                style={{ boxShadow: "var(--shadow-luxury)", animation: "fade-in 1.4s ease both" }}>
             <img src={heroBride} alt="Indian bride wearing exquisite gold and diamond bridal jewellery"
-                 width={1024} height={1280} className="h-full w-full object-cover" />
+                 width={1024} height={1280} className="absolute inset-0 h-full w-full object-cover" />
             {/* gold edge */}
             <div className="pointer-events-none absolute inset-3 border border-[var(--gold)]/40" />
           </div>

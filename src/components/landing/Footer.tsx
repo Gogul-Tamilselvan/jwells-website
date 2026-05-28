@@ -59,7 +59,7 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="flex flex-col items-center justify-between gap-3 pt-8 text-xs text-muted-foreground sm:flex-row">
+        <div className="flex flex-col items-center justify-between gap-4 pt-8 text-xs text-muted-foreground sm:flex-row">
           <p>© {new Date().getFullYear()} Aurelia Fine Jewellery. All rights reserved.</p>
           <p className="tracking-[0.2em]">CRAFTED IN INDIA · WORN WORLDWIDE</p>
         </div>

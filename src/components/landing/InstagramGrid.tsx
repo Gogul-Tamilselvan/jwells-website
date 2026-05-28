@@ -30,7 +30,7 @@ export function InstagramGrid() {
             <a key={i} href="#" className="group mb-4 block break-inside-avoid overflow-hidden rounded-[2px] bg-ivory lg:mb-5">
               <div className={`relative ${it.h}`}>
                 <img src={it.img} alt="Aurelia jewellery on Instagram" loading="lazy" width={800} height={1000}
-                     className="h-full w-full object-cover transition-transform duration-[1100ms] group-hover:scale-105" />
+                     className="absolute inset-0 h-full w-full object-cover transition-transform duration-[1100ms] group-hover:scale-105" />
                 <div className="absolute inset-0 bg-foreground/0 transition group-hover:bg-foreground/30" />
                 <Instagram className="absolute left-1/2 top-1/2 h-7 w-7 -translate-x-1/2 -translate-y-1/2 text-ivory opacity-0 transition group-hover:opacity-100" strokeWidth={1.4} />
               </div>

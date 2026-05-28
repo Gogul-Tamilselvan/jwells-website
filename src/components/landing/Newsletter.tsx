@@ -19,7 +19,7 @@ export function Newsletter() {
         </p>
         <form
           onSubmit={(e) => { e.preventDefault(); if (email) { setDone(true); setEmail(""); } }}
-          className="mx-auto mt-10 flex max-w-lg overflow-hidden rounded-full border border-border bg-ivory pl-2 pr-2 py-2"
+          className="mx-auto mt-10 flex max-w-lg overflow-hidden rounded-full border border-border bg-ivory px-2 py-2"
           style={{ boxShadow: "var(--shadow-soft)" }}
         >
           <input
