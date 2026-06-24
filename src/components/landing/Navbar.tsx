@@ -37,8 +37,9 @@ export function Navbar() {
   const left = NAV_LINKS.slice(0, 3);
   const right = NAV_LINKS.slice(3);
 
-  const linkClass =
-    "group relative text-[11px] font-medium uppercase tracking-[0.2em] text-charcoal/80 hover:text-foreground cursor-pointer";
+  const linkClass = `group relative text-[11px] font-medium uppercase tracking-[0.2em] cursor-pointer transition-colors ${
+    scrolled ? "text-charcoal/80 hover:text-foreground" : "text-white/90 hover:text-white"
+  }`;
 
   return (
     <header
@@ -65,7 +66,7 @@ export function Navbar() {
 
         {/* Logo */}
         <a href="/" className="flex flex-1 items-center justify-center lg:flex-none">
-          <span className="font-display text-2xl tracking-[0.35em] text-foreground lg:text-3xl">
+          <span className={`font-display text-2xl tracking-[0.35em] lg:text-3xl transition-colors ${scrolled ? 'text-foreground' : 'text-white'}`}>
             AUR<span className="text-gold-shimmer">E</span>LIA
           </span>
         </a>
@@ -84,7 +85,7 @@ export function Navbar() {
               </button>
             ))}
           </nav>
-          <div className="ml-2 flex items-center gap-3 text-charcoal/80">
+          <div className={`ml-2 flex items-center gap-3 transition-colors ${scrolled ? 'text-charcoal/80' : 'text-white'}`}>
             <button
               aria-label="Menu"
               className="lg:hidden"
