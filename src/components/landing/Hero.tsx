@@ -3,7 +3,7 @@ import { ArrowRight } from "lucide-react";
 
 export function Hero() {
   return (
-    <section className="relative h-screen min-h-[600px] w-full overflow-hidden flex items-center justify-center">
+    <section className="relative h-screen min-h-[600px] w-full overflow-hidden flex items-center">
       {/* Background Image */}
       <div className="absolute inset-0 z-0">
         <img 
@@ -16,7 +16,7 @@ export function Hero() {
       </div>
 
       {/* Content */}
-      <div className="relative z-10 mx-auto max-w-5xl px-6 text-center text-[var(--ivory)]">
+      <div className="relative z-10 container mx-auto px-6 text-[var(--ivory)]">
         <p className="animate-[fade-up_0.9s_ease_both] text-[11px] uppercase tracking-[0.45em] text-[var(--gold)]">
           ✦ The Heirloom Edit · 2025
         </p>
@@ -26,13 +26,13 @@ export function Hero() {
           <br />
           <span className="italic text-[var(--gold-shimmer)]">for every</span> celebration
         </h1>
-        <p className="mx-auto mt-7 max-w-xl text-[16px] leading-relaxed text-white/90"
+        <p className="mt-7 max-w-xl text-[16px] leading-relaxed text-white/90"
            style={{ animation: "fade-up 1s ease 0.25s both", textShadow: "0 2px 12px rgba(0,0,0,0.5)" }}>
           A modern Indian jewellery house — heirloom craftsmanship, bridal silhouettes,
           and contemporary diamond stories, made for the women who write their own history.
         </p>
 
-        <div className="mt-10 flex flex-wrap items-center justify-center gap-4" style={{ animation: "fade-up 1s ease 0.4s both" }}>
+        <div className="mt-10 flex flex-wrap items-center gap-4" style={{ animation: "fade-up 1s ease 0.4s both" }}>
           <a href="#categories"
              className="group inline-flex items-center gap-3 rounded-full bg-[var(--ivory)] px-8 py-4 text-[12px] uppercase tracking-[0.25em] text-foreground transition hover:bg-[var(--gold)] hover:text-white">
             Shop Collection

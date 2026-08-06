@@ -6,7 +6,6 @@ import bangles from "@/assets/cat-bangles.jpg";
 import bridal from "@/assets/cat-bridal.jpg";
 import diamond from "@/assets/cat-diamond.jpg";
 import temple from "@/assets/cat-temple.jpg";
-import daily from "@/assets/cat-daily.jpg";
 
 const featured = { name: "Necklaces", img: necklaces, index: 1 };
 
@@ -18,8 +17,6 @@ const grid = [
   { name: "Diamond Edit", img: diamond, index: 6 },
   { name: "Temple Jewellery", img: temple, index: 7 },
 ];
-
-const bottom = { name: "Daily Wear", img: daily, index: 8 };
 
 function CategoryCard({
   name, img, index, className = "",
@@ -48,7 +45,7 @@ export function Categories() {
         <SectionHeading
           eyebrow="The House"
           title={<>Curated <em className="italic text-gold-shimmer">Collections</em></>}
-          description="Eight worlds of craftsmanship. From the heirloom polki of Jaipur to the quiet brilliance of solitaires, every piece is its own story."
+          description="Seven worlds of craftsmanship. From the heirloom polki of Jaipur to the quiet brilliance of solitaires, every piece is its own story."
         />
 
         {/* ── Desktop: left tall card + right 2×3 grid ── */}
@@ -79,18 +76,12 @@ export function Categories() {
           </div>
         </div>
 
-        {/* Bottom full-width card (desktop) */}
-        <div className="mt-5 hidden lg:block">
-          <CategoryCard {...bottom} className="h-[260px] w-full" />
-        </div>
-
         {/* ── Mobile: simple 2-column grid ── */}
         <div className="mt-12 grid grid-cols-2 gap-3 lg:hidden">
           <CategoryCard {...featured} className="col-span-2 h-[320px]" />
           {grid.map((it) => (
             <CategoryCard key={it.name} {...it} className="h-[200px]" />
           ))}
-          <CategoryCard {...bottom} className="col-span-2 h-[200px]" />
         </div>
       </div>
     </section>

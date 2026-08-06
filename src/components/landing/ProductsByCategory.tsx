@@ -13,7 +13,6 @@ import catBangles from "@/assets/cat-bangles.jpg";
 import catBridal from "@/assets/cat-bridal.jpg";
 import catDiamond from "@/assets/cat-diamond.jpg";
 import catTemple from "@/assets/cat-temple.jpg";
-import catDaily from "@/assets/cat-daily.jpg";
 
 type Product = {
   name: string;
@@ -54,13 +53,9 @@ const products: Product[] = [
   // Temple
   { name: "Devi Temple Set",         price: "₹ 5,90,000", img: catTemple,    tag: "Heritage",   category: "Temple" },
   { name: "Lakshmi Gold Pendant",    price: "₹ 2,35,000", img: p4,                              category: "Temple" },
-
-  // Daily Wear
-  { name: "Everyday Gold Chain",     price: "₹ 68,000",   img: catDaily,     tag: "New",        category: "Daily Wear" },
-  { name: "Slim Gold Bangle",        price: "₹ 45,500",   img: p3,                              category: "Daily Wear" },
 ];
 
-const categories = [ALL, "Necklaces", "Earrings", "Rings", "Bangles", "Bridal", "Diamond", "Temple", "Daily Wear"];
+const categories = [ALL, "Necklaces", "Earrings", "Rings", "Bangles", "Bridal", "Diamond", "Temple"];
 
 export function ProductsByCategory() {
   const [active, setActive] = useState(ALL);
